@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Speaking - English Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">ENGLISH HUB</a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="beginner.html" class="nav-link">BEGINNER</a>
+                <a href="intermediate.html" class="nav-link">INTERMEDIATE</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="skill-hero speaking">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> > 
+                    <a href="beginner.html">Beginner</a> > 
+                    <span>Speaking</span>
+                </div>
+                <h1 class="skill-title">
+                    <i data-feather="mic"></i> BEGINNER SPEAKING
+                </h1>
+                <p class="skill-description">
+                    Build confidence in speaking English with pronunciation and basic conversation practice
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="lesson-card">
+                        <div class="lesson-icon">
+                            <i data-feather="volume-2"></i>
+                        </div>
+                        <h3>Pronunciation Basics</h3>
+                        <p>Learn correct pronunciation of English sounds</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i data-feather="clock"></i> 25 min</span>
+                            <span class="level"><i data-feather="star"></i> Basic</span>
+                        </div>
+                        <a href="#" class="lesson-btn" onclick="showComingSoon()">START LESSON</a>
+                    </div>
+                    
+                    <div class="lesson-card">
+                        <div class="lesson-icon">
+                            <i data-feather="user-plus"></i>
+                        </div>
+                        <h3>Greetings & Introductions</h3>
+                        <p>Master basic greetings and self-introduction</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i data-feather="clock"></i> 18 min</span>
+                            <span class="level"><i data-feather="star"></i> Basic</span>
+                        </div>
+                        <a href="#" class="lesson-btn" onclick="showComingSoon()">START LESSON</a>
+                    </div>
+                    
+                    <div class="lesson-card">
+                        <div class="lesson-icon">
+                            <i data-feather="shopping-cart"></i>
+                        </div>
+                        <h3>Shopping Conversations</h3>
+                        <p>Practice speaking in shopping scenarios</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i data-feather="clock"></i> 22 min</span>
+                            <span class="level"><i data-feather="star"></i> Basic</span>
+                        </div>
+                        <a href="#" class="lesson-btn" onclick="showComingSoon()">START LESSON</a>
+                    </div>
+                    
+                    <div class="lesson-card">
+                        <div class="lesson-icon">
+                            <i data-feather="coffee"></i>
+                        </div>
+                        <h3>Ordering Food</h3>
+                        <p>Learn to order food in restaurants</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i data-feather="clock"></i> 20 min</span>
+                            <span class="level"><i data-feather="star"></i> Basic</span>
+                        </div>
+                        <a href="#" class="lesson-btn" onclick="showComingSoon()">START LESSON</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item">
+            <i data-feather="home"></i>
+            <span>Home</span>
+        </a>
+        <a href="beginner.html" class="bottom-nav-item active">
+            <i data-feather="sunrise"></i>
+            <span>Beginner</span>
+        </a>
+        <a href="intermediate.html" class="bottom-nav-item">
+            <i data-feather="trending-up"></i>
+            <span>Intermediate</span>
+        </a>
+        <a href="index.html#about" class="bottom-nav-item">
+            <i data-feather="info"></i>
+            <span>About</span>
+        </a>
+    </nav>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 English Learning Hub. Made with <i data-feather="heart"></i> for learners.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        function showComingSoon() {
+            alert('🚀 Coming Soon! This lesson will be available in the next update.');
+        }
+    </script>
+</body>
+</html>

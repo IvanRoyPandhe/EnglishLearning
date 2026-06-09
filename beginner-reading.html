@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Reading - English Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">ENGLISH HUB</a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="beginner.html" class="nav-link">BEGINNER</a>
+                <a href="intermediate.html" class="nav-link">INTERMEDIATE</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="skill-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> > 
+                    <a href="beginner.html">Beginner</a> > 
+                    <span>Reading</span>
+                </div>
+                <h1 class="skill-title">
+                    <i data-feather="book-open"></i> BEGINNER READING
+                </h1>
+                <p class="skill-description">
+                    Master basic English reading skills with simple texts and comprehension exercises
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="lesson-card">
+                        <div class="lesson-icon">
+                            <i data-feather="file-text"></i>
+                        </div>
+                        <h3>Simple Stories</h3>
+                        <p>Read basic stories with everyday vocabulary</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i data-feather="clock"></i> 15 min</span>
+                            <span class="level"><i data-feather="star"></i> Basic</span>
+                        </div>
+                        <a href="#" class="lesson-btn" onclick="showComingSoon()">START LESSON</a>
+                    </div>
+                    
+                    <div class="lesson-card">
+                        <div class="lesson-icon">
+                            <i data-feather="newspaper"></i>
+                        </div>
+                        <h3>Basic News</h3>
+                        <p>Simple news articles for beginners</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i data-feather="clock"></i> 20 min</span>
+                            <span class="level"><i data-feather="star"></i> Basic</span>
+                        </div>
+                        <a href="#" class="lesson-btn" onclick="showComingSoon()">START LESSON</a>
+                    </div>
+                    
+                    <div class="lesson-card">
+                        <div class="lesson-icon">
+                            <i data-feather="home"></i>
+                        </div>
+                        <h3>Daily Life Texts</h3>
+                        <p>Reading about everyday situations</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i data-feather="clock"></i> 12 min</span>
+                            <span class="level"><i data-feather="star"></i> Basic</span>
+                        </div>
+                        <a href="#" class="lesson-btn" onclick="showComingSoon()">START LESSON</a>
+                    </div>
+                    
+                    <div class="lesson-card">
+                        <div class="lesson-icon">
+                            <i data-feather="heart"></i>
+                        </div>
+                        <h3>Children's Books</h3>
+                        <p>Classic children's literature simplified</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i data-feather="clock"></i> 18 min</span>
+                            <span class="level"><i data-feather="star"></i> Basic</span>
+                        </div>
+                        <a href="#" class="lesson-btn" onclick="showComingSoon()">START LESSON</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item">
+            <i data-feather="home"></i>
+            <span>Home</span>
+        </a>
+        <a href="beginner.html" class="bottom-nav-item active">
+            <i data-feather="sunrise"></i>
+            <span>Beginner</span>
+        </a>
+        <a href="intermediate.html" class="bottom-nav-item">
+            <i data-feather="trending-up"></i>
+            <span>Intermediate</span>
+        </a>
+        <a href="index.html#about" class="bottom-nav-item">
+            <i data-feather="info"></i>
+            <span>About</span>
+        </a>
+    </nav>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 English Learning Hub. Made with <i data-feather="heart"></i> for learners.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        function showComingSoon() {
+            alert('🚀 Coming Soon! This lesson will be available in the next update.');
+        }
+    </script>
+</body>
+</html>

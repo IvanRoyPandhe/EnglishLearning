@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Learning Hub - Neobrutalism</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">ENGLISH HUB</h1>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">HOME</a>
+                <a href="#about" class="nav-link">ABOUT</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">
+                        LEARN ENGLISH<br>
+                        <span class="highlight">THE BRUTAL WAY</span>
+                    </h2>
+                    <p class="hero-subtitle">Master English with our interactive learning platform</p>
+                    <button class="cta-btn" onclick="scrollToLevels()">START LEARNING</button>
+                </div>
+                <div class="hero-graphic">
+                    <div class="floating-card card-1">
+                        <i data-feather="book-open"></i>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i data-feather="target"></i>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i data-feather="zap"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="levels" class="levels">
+            <div class="container">
+                <h2 class="section-title">CHOOSE YOUR LEVEL</h2>
+
+                <!-- Beginner Level -->
+                <div class="level-card beginner">
+                    <div class="level-header">
+                        <h3 class="level-title">BEGINNER</h3>
+                        <span class="level-badge">BASIC</span>
+                    </div>
+                    <p class="level-description">Start your English journey from the ground up</p>
+
+                    <div class="skills-grid">
+                        <a href="beginner.html" class="skill-card reading">
+                            <div class="skill-icon">
+                                <i data-feather="book-open"></i>
+                            </div>
+                            <h4>EXPLORE BEGINNER</h4>
+                            <p>Start your English journey</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Intermediate Level -->
+                <div class="level-card intermediate">
+                    <div class="level-header">
+                        <h3 class="level-title">INTERMEDIATE</h3>
+                        <span class="level-badge">ADVANCED</span>
+                    </div>
+                    <p class="level-description">Take your English skills to the next level</p>
+
+                    <div class="skills-grid">
+                        <a href="intermediate.html" class="skill-card speaking">
+                            <div class="skill-icon">
+                                <i data-feather="trending-up"></i>
+                            </div>
+                            <h4>EXPLORE INTERMEDIATE</h4>
+                            <p>Take your skills to next level</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <h2 class="section-title">WHY CHOOSE US?</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i data-feather="zap"></i>
+                            </div>
+                            <h3>FAST LEARNING</h3>
+                            <p>Accelerated learning methods</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i data-feather="target"></i>
+                            </div>
+                            <h3>TARGETED PRACTICE</h3>
+                            <p>Focused skill development</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i data-feather="award"></i>
+                            </div>
+                            <h3>PROVEN RESULTS</h3>
+                            <p>Track your progress</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="#home" class="bottom-nav-item active" onclick="scrollToSection('home')">
+            <i data-feather="home"></i>
+            <span>Home</span>
+        </a>
+        <a href="beginner.html" class="bottom-nav-item">
+            <i data-feather="sunrise"></i>
+            <span>Beginner</span>
+        </a>
+        <a href="intermediate.html" class="bottom-nav-item">
+            <i data-feather="trending-up"></i>
+            <span>Intermediate</span>
+        </a>
+        <a href="#about" class="bottom-nav-item" onclick="scrollToSection('about')">
+            <i data-feather="info"></i>
+            <span>About</span>
+        </a>
+    </nav>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 English Learning Hub. Made with <i data-feather="heart"></i> for learners.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+
+        // Fix scroll to levels function
+        function scrollToLevels() {
+            const levelsSection = document.getElementById('levels');
+            if (levelsSection) {
+                levelsSection.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Scroll to any section function
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Bottom nav active state
+        window.addEventListener('scroll', function () {
+            const sections = document.querySelectorAll('section[id]');
+            const bottomNavItems = document.querySelectorAll('.bottom-nav-item');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            bottomNavItems.forEach(item => {
+                item.classList.remove('active');
+                const href = item.getAttribute('href');
+                if (href === `#${current}`) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
